@@ -1,22 +1,3 @@
-// =============================================
-//  SMART CAMPUS MANAGEMENT SYSTEM
-//  UET Lahore (KSK Campus) - CSC-200L DSA CCP
-//  Data Structures: Graph, BST, Queue, Stack,
-//                   Hash Table, Sorting
-//
-//  FIXES & IMPROVEMENTS:
-//  - Rule of Three enforced on DynArray
-//  - BST fully destructed (no memory leak)
-//  - HistoryStack destructor added
-//  - HashTable uses tombstone deletion
-//  - BFS uses dynamic queue (no overflow)
-//  - All graph node IDs bounds-checked
-//  - cin error-state cleared after bad input
-//  - pause() fixed (no double-ignore bug)
-//  - sortMenu input flow corrected
-//  - All const-correctness applied
-//  - Dijkstra overflow guard on dist addition
-// =============================================
 
 #include <iostream>
 #include <string>
